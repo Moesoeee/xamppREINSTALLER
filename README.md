@@ -23,4 +23,3 @@ XAMPP Reinstaller is an **open-source project** that helps you quickly reinstall
 2. Navigate to the project folder inside C:/Users/youruser/xamppreinstaller  
 3. Run the main script using Python:  
    python main.py
-
