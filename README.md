@@ -1,7 +1,19 @@
-**XAMPP Reinstaller**
+# XAMPP Reinstaller  
+XAMPP Reinstaller is an **open-source project** that helps you quickly reinstall XAMPP. It’s designed for convenience, but it is **experimental software** and comes with **no guarantees**.  
 
+![Warning](https://img.shields.io/badge/⚠️-WARNING-red)  
 
-XAMPP Reinstaller is an open-source project designed to help users quickly reinstall XAMPP on their system. It aims to simplify the process of setting up a fresh XAMPP installation without manually uninstalling and reinstalling components.
+> ⚠️ **WARNING**  
+> This project may not be safe to use with important files or active projects.  
+> Always back up your data before using. The project is provided *as-is*.  
 
-<p style="color:red;"><strong>⚠️ WARNING:</strong> This is an experimental tool and may not be safe to use with important files. Always back up your data before using this software. The project is provided “as-is” with no guarantees.</p>
+## 🔧 Requirements  
+- A global installation of **Python 3**  
+- XAMPP installed on your system  
 
+## 📥 Installation  
+```text
+1. Download or clone this repository.  
+2. Place the project folder inside:  
+   C:/Users/<youruser>/  
+3. (Optional) Zip the project if you want to move/share it.  
